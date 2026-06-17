@@ -16,4 +16,22 @@
 #t1{
     padding: 40px 0 10px 0;
 }
-.inferior
+.inferior{
+    background-color: #E9F1FA;
+    padding: 30px;
+}
+.texto{
+    background-color: aquamarine;
+    width: 40%;
+    display: inline-block;
+    margin: 0 40px 0 0;
+    vertical-align: top;
+    line-height: 1.5;
+}
+.img2{
+    width: 40%;
+}
+#t2{
+    font-size: 22px;
+    margin: 0 0 10px 0;
+}
